@@ -1,0 +1,45 @@
+.novelty {
+    background-image: url('/imgs/novelty-bacground.jpg');
+    height: 761px;
+    position: relative;
+    padding: 55px 0;
+
+    .container__novelty {
+        display: flex;
+        align-items: center;
+        height: 100%;
+    }
+
+    &__sideText {
+        width: 336px;
+        height: 100%;
+        padding-right: 66px;
+    }
+
+    &__h2 {
+        font-size: 30px;
+        font-weight: 700;
+        margin-bottom: 26px;
+        color: rgba(255, 255, 255, 1);
+    }
+
+    &__text {
+        font-size: 18px;
+        font-weight: 500;
+        line-height: 27px;
+        color: rgba(255, 255, 255, 0.7);
+        padding-bottom: 79px;
+    }
+
+    &__moreNovelty {
+        font-size: 20px;
+        font-weight: 600;
+        line-height: 46px;
+        color: rgba(232, 170, 49, 1);
+    }
+}
+
+.cards__list-novelty {
+    height: 615px;
+    width: 1185px;
+}

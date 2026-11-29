@@ -1,0 +1,110 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Montserrat", "sanserif";
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  margin: 0 auto;
+  width: 1575px;
+}
+
+.cards {
+  padding: 120px 0;
+}
+.cards .cards__container {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+.cards .cards__container .cards__h2 {
+  font-size: 30px;
+  font-weight: 700;
+}
+.cards .cards__container .cards__list,
+.cards .cards__container .cards__list-scrollX {
+  height: 615px;
+  width: 100%;
+  display: flex;
+  gap: 20px;
+  outline: auto;
+}
+.cards .cards__container .cards__list-scrollX {
+  overflow-x: auto;
+}
+
+.card {
+  width: 375px;
+  height: 600px !important;
+  border: 1px solid black;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.card > *:not(.card__img) {
+  width: 100%;
+}
+.card__img {
+  width: 270px;
+  height: 240px;
+}
+.card__addToCart {
+  height: 50px;
+  background-color: rgb(232, 170, 49);
+  color: white;
+  width: 100%;
+  border: 0;
+  cursor: pointer;
+}
+
+.novelty {
+  background-image: url("/imgs/novelty-bacground.jpg");
+  height: 761px;
+  position: relative;
+  padding: 55px 0;
+}
+.novelty .container__novelty {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+.novelty__sideText {
+  width: 336px;
+  height: 100%;
+  padding-right: 66px;
+}
+.novelty__h2 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 26px;
+  color: rgb(255, 255, 255);
+}
+.novelty__text {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 27px;
+  color: rgba(255, 255, 255, 0.7);
+  padding-bottom: 79px;
+}
+.novelty__moreNovelty {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 46px;
+  color: rgb(232, 170, 49);
+}
+
+.cards__list-novelty {
+  height: 615px;
+  width: 1185px;
+}/*# sourceMappingURL=main.css.map */
