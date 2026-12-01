@@ -1,0 +1,115 @@
+.hero {
+    padding-bottom: 60px;
+    background: $dark url(../images/hero-bg.jpg) center / cover no-repeat;
+    color: #fff;
+    overflow: hidden;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+.hero-text {
+    padding-top: 35px;
+}
+
+.hero-title {
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 61px;
+    letter-spacing: 1px;
+}
+
+.hero-desc {
+    max-width: 830px;
+    margin-top: 23px;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0.7px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.btn {
+    display: inline-block;
+    width: 228px;
+    margin-top: 60px;
+    padding: 13px 0;
+    border-radius: 3px;
+    background: $accent;
+    box-shadow: 0 4px 20px rgba(232, 170, 49, 0.43);
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.btn:hover {
+    background: #d29521;
+}
+
+.slider-nav {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    margin-top: 46px;
+}
+
+.slider-dot {
+    width: 10px;
+    height: 10px;
+    margin-right: -18px;
+    border-radius: 50%;
+    background: $accent;
+    box-shadow: 0 4px 20px rgba(232, 170, 49, 0.66);
+}
+
+.slider-line {
+    width: 18px;
+    height: 2px;
+    background: #fff;
+}
+
+.slider-line.active {
+    background: $accent;
+}
+
+.slider-count {
+    margin-left: 15px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.slider-count span {
+    font-size: 24px;
+    color: $accent;
+}
+
+.hero-img {
+    width: 639px;
+    height: 581px;
+    margin-top: 20px;
+    margin-right: -97px;
+    margin-bottom: -30px;
+}
+
+.advantages {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 15px;
+}
+
+.advantages li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 32px;
+    text-align: center;
+}
+
+.advantages img {
+    height: 78px;
+    margin-bottom: 10px;
+    object-fit: none;
+}

@@ -1,0 +1,159 @@
+.header,
+.hero {
+    font-weight: 500;
+}
+
+.header a,
+.hero a {
+    color: inherit;
+}
+
+.header img,
+.hero img {
+    display: block;
+}
+
+.header .container,
+.hero .container {
+    width: auto;
+    max-width: 1630px;
+    padding: 0 15px;
+}
+
+.header-top {
+    background: $dark;
+    color: #fff;
+}
+
+.header-top-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+
+.top-menu {
+    display: flex;
+    gap: 50px;
+    font-size: 16px;
+}
+
+.header .top-menu a:hover,
+.header .main-menu a:hover {
+    color: $accent;
+}
+
+.account {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.header-middle {
+    background: $light;
+}
+
+.header-middle-inner {
+    display: flex;
+    align-items: center;
+    height: 90px;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 377px;
+    height: 41px;
+    margin-left: 158px;
+    padding: 0 20px;
+    border: 1px solid #040404;
+    border-radius: 3px;
+    background: rgba(7, 7, 7, 0.03);
+}
+
+.search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: none;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.city {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.phone {
+    position: relative;
+    margin-left: 74px;
+    padding-right: 24px;
+    font-size: 18px;
+    font-weight: 600;
+    text-align: right;
+}
+
+.phone a {
+    display: block;
+}
+
+.phone .phone-call {
+    color: $accent;
+}
+
+.phone-arrow {
+    position: absolute;
+    top: 6px;
+    right: 0;
+}
+
+.favorite {
+    margin-left: 30px;
+}
+
+.cart {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-left: 30px;
+    font-size: 16px;
+}
+
+.cart-price,
+.cart-order {
+    display: block;
+}
+
+.cart-order {
+    margin-top: 5px;
+    color: $accent;
+}
+
+.header-bottom {
+    background: $dark;
+}
+
+.main-menu {
+    display: flex;
+    gap: 136px;
+    font-size: 18px;
+    color: #fff;
+}
+
+.main-menu a {
+    padding: 23px 0;
+    border-bottom: 2px solid transparent;
+}
+
+.main-menu .active {
+    color: $accent;
+    border-color: $accent;
+}

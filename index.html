@@ -1,13 +1,124 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZLATMAX — інтернет-магазин ножів</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./css/main.css">
-    <title>Document</title>
+    <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
+    <header class="header">
+        <div class="header-top">
+            <div class="container header-top-inner">
+                <nav class="top-menu">
+                    <a href="#">Про нас</a>
+                    <a href="#">Оплата та доставка</a>
+                    <a href="#">Новини</a>
+                    <a href="#">Контакти</a>
+                </nav>
+                <a class="account" href="#">
+                    <img src="images/icon-user.svg" alt="">
+                    Особистий кабінет
+                </a>
+            </div>
+        </div>
+
+        <div class="header-middle">
+            <div class="container header-middle-inner">
+                <a class="logo" href="#">
+                    <img src="images/logo.svg" alt="ZLATMAX">
+                </a>
+
+                <form class="search">
+                    <img src="images/icon-search.svg" alt="">
+                    <input type="text" placeholder="Пошук">
+                </form>
+
+                <div class="city">
+                    <img src="images/icon-location.svg" alt="">
+                    Київ
+                </div>
+
+                <div class="phone">
+                    <a href="tel:+380679341987">+380 (67) 934-19-87</a>
+                    <a class="phone-call" href="#">Замовити дзвінок</a>
+                    <img class="phone-arrow" src="images/icon-arrow.svg" alt="">
+                </div>
+
+                <a class="favorite" href="#">
+                    <img src="images/icon-heart.svg" alt="Обране">
+                </a>
+
+                <a class="cart" href="#">
+                    <img src="images/icon-cart.svg" alt="Кошик">
+                    <span>
+                        <span class="cart-price">0 ₴</span>
+                        <span class="cart-order">Оформити замовлення</span>
+                    </span>
+                </a>
+            </div>
+        </div>
+
+        <div class="header-bottom">
+            <nav class="container main-menu">
+                <a class="active" href="#">Каталог ножів</a>
+                <a href="#">Клинкова зброя</a>
+                <a href="#">Сувенірні вироби</a>
+                <a href="#">Ліхтарі ARMYTEK</a>
+                <a href="#">Супутні товари</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title"><b>Інтернет-магазин якісних</b><br>ножів та спорядження</h1>
+                    <p class="hero-desc">
+                        Вітаємо у ZLATMAX! У каталозі знайдете ножі та спорядження <br>
+                        для кухні, подорожей і повсякденних справ. Обирайте за призначенням, <br>
+                        зручністю та матеріалами, що відповідають вашим потребам.
+                    </p>
+                    <a class="btn" href="#">Докладніше</a>
+
+                    <div class="slider-nav">
+                        <span class="slider-dot"></span>
+                        <span class="slider-line active"></span>
+                        <span class="slider-line"></span>
+                        <span class="slider-line"></span>
+                        <span class="slider-line"></span>
+                        <p class="slider-count"><span>01</span>/4</p>
+                    </div>
+                </div>
+
+                <img class="hero-img" src="images/hero-knives.png" alt="Набір ножів">
+            </div>
+
+            <ul class="advantages">
+                <li>
+                    <img src="images/icon-return.svg" alt="">
+                    <p>Повернення товарів <br>за умовами продавця</p>
+                </li>
+                <li>
+                    <img src="images/icon-delivery.svg" alt="">
+                    <p>Доставка Україною <br>зручним способом</p>
+                </li>
+                <li>
+                    <img src="images/icon-order.svg" alt="">
+                    <p>Оформлення замовлення <br>без реєстрації.</p>
+                </li>
+                <li>
+                    <img src="images/icon-discount.svg" alt="">
+                    <p>Знижки для постійних <br>покупців.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
     <section class="cards">
         <div class="container cards__container">
             <h2 class="cards__h2">Хіти продажів</h2>
